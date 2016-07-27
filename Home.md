@@ -158,6 +158,14 @@ API_URL + news
 
 ## User service:
 
+### Get all (portion of) users. Has optional param "cursor".
+Method: GET <br>
+API_URL + users?cursor={cursor} <br>
+Responses:<br>
+`400: {"message": ""}`<br>
+`200: {"users": []}`
+<br>
+
 ### Get User's profile by Id.
 Method: GET <br>
 API_URL + users/{userId} <br>
@@ -204,4 +212,28 @@ API_URL + users/me/invites/researches/{researchId}/declined
 Method: POST <br>
 Params: {"oldPassword": String,  "newPassword": String} <br>
 API_URL + users/me/password
+<br>
+
+### Get Researches created by current User (requires "admin" role)
+Method: GET <br>
+API_URL + users/{userId}/researches <br>
+Responses:<br>
+`400: {"message": ""}`<br>
+`200: {}`
+<br>
+
+### Get Forums created by current User (requires "admin" role)
+Method: GET <br>
+API_URL + users/{userId}/forums<br>
+Responses:<br>
+`400: {"message": ""}`<br>
+`200: {}`
+<br>
+
+### Get Messages created by current User (requires "admin" role)
+Method: GET <br>
+API_URL + users/{userId}/messages <br>
+Responses:<br>
+`400: {"message": ""}`<br>
+`200: {}`
 <br>
