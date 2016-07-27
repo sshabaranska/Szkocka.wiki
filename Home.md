@@ -1,6 +1,6 @@
 # Back-end API description
 
-## About page:
+## About service:
 
 ### Get information about the platform, which keeps the community informed about vision, goals and rules of the research group
 Method: GET <br>
