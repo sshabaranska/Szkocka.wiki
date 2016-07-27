@@ -156,3 +156,52 @@ Params: {"title": String, "body": String, "image_url": String} <br>
 API_URL + news 
 <br>
 
+## User service:
+
+### Get User's profile by Id.
+Method: GET <br>
+API_URL + users/{userId} <br>
+Responses:<br>
+`400: {"message": ""}`<br>
+`200: {"status": string, "supervisor_in": Number, "created_forums": Number, "researcher_in": [{"status": String, "description": {"detailed": string, "brief": String}, "area": String, "title": String, "created": String, "image_url": String, "relationship_type": "NONE", "id": Number, "tags": []}], "posted_messages": Number, "id": Number, "cv": String, "supervisor_of": [{"status": String, "description": {"detailed": string, "brief": String}, "area": String, "title": String, "created": String, "image_url": String, "relationship_type": "NONE", "id": Number, "tags": []}], "email": string, "name": String}`
+<br>
+
+### Get MY profile.
+Method: GET <br>
+API_URL + users/me <br>
+Responses:<br>
+`400: {"message": ""}`<br>
+`200: {}`
+<br>
+
+### Update User's profile (for current user or admin)
+Method: PUT <br>
+Params: {"cv": String, "name": String} <br>
+API_URL + users/{userId}
+<br>
+
+### Get User's invitations to join other Researches.
+Method: GET <br>
+API_URL + users/me/invites/researches <br>
+Responses:<br>
+`400: {"message": ""}`<br>
+`200: {"researches": ["id": Number, "title": String]}`
+<br>
+
+### Accept invitation to join research (for current user only)
+Method: POST <br>
+Params: {} <br>
+API_URL + users/me/invites/researches/{researchId}/accepted
+<br>
+
+### Decline invitation to join research (for current user only)
+Method: POST <br>
+Params: {} <br>
+API_URL + users/me/invites/researches/{researchId}/declined
+<br>
+
+### Change password (for current user only)
+Method: POST <br>
+Params: {"oldPassword": String,  "newPassword": String} <br>
+API_URL + users/me/password
+<br>
