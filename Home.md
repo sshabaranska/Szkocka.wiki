@@ -7,7 +7,7 @@ Method: GET <br>
 API_URL + pages/about <br>
 Responses:<br>
 `400: {"message": ""}`<br>
-`200: {"content": ""}`
+`200: {"content": String}`
 <br>
 
 ### Update information about the platform (requires 'admin' role)
