@@ -237,3 +237,20 @@ Responses:<br>
 `400: {"message": ""}`<br>
 `200: {}`
 <br>
+
+### Delete Users (requires "admin" role)
+Method: POSR <br>
+Params: {"users_ids": Array} <br>
+API_URL + users/{userId}/messages <br>
+Responses:<br>
+`400: {"message": ""}`<br>
+`200: {}`
+<br>
+
+### Bann Users (requires "admin" role)
+Method: POSR <br>
+API_URL + users/{userId}/messages <br>
+Responses:<br>
+`400: {"message": ""}`<br>
+`200: {}`
+<br>
