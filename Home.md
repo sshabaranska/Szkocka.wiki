@@ -239,18 +239,18 @@ Responses:<br>
 <br>
 
 ### Delete Users (requires "admin" role)
-Method: POSR <br>
+Method: POST <br>
 Params: {"users_ids": Array} <br>
-API_URL + users/{userId}/messages <br>
+API_URL + users/deleted <br>
 Responses:<br>
 `400: {"message": ""}`<br>
 `200: {}`
 <br>
 
 ### Bann Users (requires "admin" role)
-Method: POSR <br>
+Method: POST <br>
 Params: {"users_ids": Array, "ban_forums": Boolean, "ban_messages": Boolean} <br>
-API_URL + users/{userId}/messages <br>
+API_URL + users/banned <br>
 Responses:<br>
 `400: {"message": ""}`<br>
 `200: {}`
