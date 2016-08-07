@@ -249,6 +249,7 @@ Responses:<br>
 
 ### Bann Users (requires "admin" role)
 Method: POSR <br>
+Params: {"users_ids": Array, "ban_forums": Boolean, "ban_messages": Boolean} <br>
 API_URL + users/{userId}/messages <br>
 Responses:<br>
 `400: {"message": ""}`<br>
